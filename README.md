@@ -1,5 +1,7 @@
 # Shreya Gupta — Personal Portfolio
 
+<p align="center"><a href="https://portfolio-lc1f.vercel.app/"><strong>🌐 Live Demo</strong></a> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/portfolio"><strong>💻 Source Code</strong></a></p>
+
 A personal portfolio website introducing my work and interests across AI, machine learning, data analytics, and full-stack development. The experience uses a cinematic introduction, motion-led visual sections, and project-focused content.
 
 ## Live Portfolio
